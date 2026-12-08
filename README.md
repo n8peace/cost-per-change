@@ -7,7 +7,7 @@ Count AI coding tokens per shipped change in local git repos. Tokens per shipped
 Requires Python 3.11 or newer and git. GitHub CLI (`gh`) is optional.
 
 ```sh
-pipx install git+https://github.com/OWNER/cost-per-change
+pipx install git+https://github.com/n8peace/cost-per-change
 ```
 
 ## Use
