@@ -1,0 +1,11 @@
+claude_logs = "~/.claude/projects/**/*.jsonl"
+codex_logs = "~/.codex/sessions/**/*.jsonl"
+repos = ["~/code/widget-shop", "~/code/tiny-*" ]
+exclude_paths = ["~/code/archive/*"]
+fix_words = ["fix", "fixup", "hotfix", "revert"]
+window_days = 7
+default_branch = "main"
+
+[product_names]
+"*/widget-shop" = "Widget Shop"
+"*/tiny-*" = "Small Tools"

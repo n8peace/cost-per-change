@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cost-per-change"
+version = "0.1.0"
+description = "Count AI coding tokens per shipped git change"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+
+[project.scripts]
+cost-per-change = "cost_per_change:main"
+
+[tool.setuptools]
+py-modules = ["cost_per_change"]
